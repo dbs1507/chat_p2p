@@ -1,0 +1,15 @@
+{
+  "cid": "sha256-62da944f4bb13add79c4022f943c53088a415f70b99137637e42ae2b63ec9727",
+  "name": "Curriculo_Daniel.pdf",
+  "mimeType": "application/pdf",
+  "size": 91953,
+  "blockSize": 262144,
+  "blocks": [
+    {
+      "cid": "sha256-62da944f4bb13add79c4022f943c53088a415f70b99137637e42ae2b63ec9727",
+      "size": 91953,
+      "index": 0
+    }
+  ],
+  "createdAt": 1773425804866
+}

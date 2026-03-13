@@ -1,0 +1,75 @@
+{
+  "cid": "sha256-3d2708fb279b702bc11989f44a84997529ad70e8b9b094c71ecd7fcac0100c46",
+  "name": "IMG_2122.jpeg",
+  "mimeType": "image/jpeg",
+  "size": 3261612,
+  "blockSize": 262144,
+  "blocks": [
+    {
+      "cid": "sha256-aa4c4480efcf212baae264ba581ad18ba3cef15ea1118264fa2e22a7c8f7245e",
+      "size": 262144,
+      "index": 0
+    },
+    {
+      "cid": "sha256-f810f2f9f53c15a3a36db5f022dc365796963fd2786537b97fe716ff9033169b",
+      "size": 262144,
+      "index": 1
+    },
+    {
+      "cid": "sha256-837ce2daa14077c857fb052e806b01aaedf4c1a7e4a89113aae073ebe2b7b7fa",
+      "size": 262144,
+      "index": 2
+    },
+    {
+      "cid": "sha256-96d08ea5a00506a2ce0a835b92fadf8ce935fca1c68a4593e58d24f99a4c9c23",
+      "size": 262144,
+      "index": 3
+    },
+    {
+      "cid": "sha256-5554cdf3d1fefe43dd0f3d52afa7333cc9dc787f429203f0cbf7b7caf8062eb2",
+      "size": 262144,
+      "index": 4
+    },
+    {
+      "cid": "sha256-f5f5649ee8d84b41fddb0db0165f87da70b0ac4a8d72152af6638607f1bee33d",
+      "size": 262144,
+      "index": 5
+    },
+    {
+      "cid": "sha256-fd106488897b36b5c469dd18ef8375d727852efce5c2afa747be8e7f2f4cd0e5",
+      "size": 262144,
+      "index": 6
+    },
+    {
+      "cid": "sha256-897ddecd2122bd5da458c929265144332509205a4c426a081d0b6f082cd826d2",
+      "size": 262144,
+      "index": 7
+    },
+    {
+      "cid": "sha256-41d80bf16508166f7f5d612a3b58642c9cfac55d6dd3d15b09a4da14f9ee21b3",
+      "size": 262144,
+      "index": 8
+    },
+    {
+      "cid": "sha256-8361c6a493b3824dea89dcf1c860bc76f3eb8d81d7dc170154860dd026d32751",
+      "size": 262144,
+      "index": 9
+    },
+    {
+      "cid": "sha256-071efc3fe6916362b2e0ad6fbaf4fa3ed82c885e5f47ac66714fde85a071893f",
+      "size": 262144,
+      "index": 10
+    },
+    {
+      "cid": "sha256-3edca3080544f06f2b4fa07dca058c8486d40d536727bb2a00f9a749854bc935",
+      "size": 262144,
+      "index": 11
+    },
+    {
+      "cid": "sha256-b8a013d83de1bcd2f1dd436578123b0a8418c535ca7e04e48bccef6f2137039e",
+      "size": 115884,
+      "index": 12
+    }
+  ],
+  "createdAt": 1773425737401
+}

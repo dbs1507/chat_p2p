@@ -1,0 +1,23 @@
+{
+  "name": "chat-p2p",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototype for a decentralized P2P internet-like network",
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev:core": "npm run dev -w @chat-p2p/core",
+    "dev:web": "npm run dev -w @chat-p2p/web",
+    "dev:daemon": "npm run dev -w @chat-p2p/node-daemon",
+    "dev:signal": "npm run dev -w @chat-p2p/signaling-server",
+    "bootstrap": "node apps/bootstrap/dist/index.js",
+    "daemon": "node apps/node-daemon/dist/index.js",
+    "signal": "node apps/signaling-server/dist/index.js"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

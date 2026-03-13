@@ -1,0 +1,21 @@
+{
+  "name": "@chat-p2p/node-daemon",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@chat-p2p/core": "*",
+    "@libp2p/peer-id": "^6.0.0",
+    "@multiformats/multiaddr": "^13.0.0",
+    "multiformats": "^13.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

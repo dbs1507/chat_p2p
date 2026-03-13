@@ -1,0 +1,20 @@
+{
+  "name": "@chat-p2p/signaling-server",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Simple signaling server for browser peers",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

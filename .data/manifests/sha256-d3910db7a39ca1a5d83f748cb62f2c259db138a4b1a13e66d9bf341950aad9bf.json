@@ -1,0 +1,15 @@
+{
+  "cid": "sha256-d3910db7a39ca1a5d83f748cb62f2c259db138a4b1a13e66d9bf341950aad9bf",
+  "name": "contrato_assinado.docx.pdf",
+  "mimeType": "application/pdf",
+  "size": 183375,
+  "blockSize": 262144,
+  "blocks": [
+    {
+      "cid": "sha256-d3910db7a39ca1a5d83f748cb62f2c259db138a4b1a13e66d9bf341950aad9bf",
+      "size": 183375,
+      "index": 0
+    }
+  ],
+  "createdAt": 1773424131940
+}
